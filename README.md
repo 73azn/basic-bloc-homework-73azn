@@ -71,7 +71,7 @@ Create a simple **“To-Do List BLoC App”** that allows users to:
 
 ### 🧾 **What to Submit**
 
-* The complete Flutter project (or a GitHub link).
+* The complete Flutter project.
 * A screenshot of the running app.
 * A short explanation describing how the event (Event) flows into the BLoC and how the state (State) updates the UI.
 
